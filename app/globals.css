@@ -1,0 +1,93 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Thryv Brand Colors */
+  --thryv-orange: #FF5000;
+  --thryv-midnight: #29355D;
+  --thryv-black: #121212;
+  --thryv-white: #FFFFFF;
+  --thryv-mist: #F4F6FB;
+  --thryv-cloud: #ECEEF1;
+  --thryv-steel: #808080;
+  --thryv-night: #4D4D4D;
+  --thryv-sapphire: #5378FC;
+  
+  /* Map to semantic tokens */
+  --background: var(--thryv-mist);
+  --foreground: var(--thryv-black);
+  --card: var(--thryv-white);
+  --card-foreground: var(--thryv-black);
+  --popover: var(--thryv-white);
+  --popover-foreground: var(--thryv-black);
+  --primary: var(--thryv-orange);
+  --primary-foreground: var(--thryv-white);
+  --secondary: var(--thryv-midnight);
+  --secondary-foreground: var(--thryv-white);
+  --muted: var(--thryv-cloud);
+  --muted-foreground: var(--thryv-steel);
+  --accent: var(--thryv-sapphire);
+  --accent-foreground: var(--thryv-white);
+  --destructive: #DC2626;
+  --destructive-foreground: var(--thryv-white);
+  --border: var(--thryv-cloud);
+  --input: var(--thryv-cloud);
+  --ring: var(--thryv-sapphire);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', 'Inter', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-display: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Thryv specific colors for Tailwind */
+  --color-thryv-orange: var(--thryv-orange);
+  --color-thryv-midnight: var(--thryv-midnight);
+  --color-thryv-black: var(--thryv-black);
+  --color-thryv-white: var(--thryv-white);
+  --color-thryv-mist: var(--thryv-mist);
+  --color-thryv-cloud: var(--thryv-cloud);
+  --color-thryv-steel: var(--thryv-steel);
+  --color-thryv-night: var(--thryv-night);
+  --color-thryv-sapphire: var(--thryv-sapphire);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom styles for tabular numbers */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
